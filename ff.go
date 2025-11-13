@@ -2,6 +2,6 @@ Pakage main
 
 import "fmt"
 
-func main() {
-	fmt.Println("дарса таёр каден")
+func main() {                     
+	fmt.Println("салом")
 }
